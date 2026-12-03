@@ -96,6 +96,10 @@ def sync_from_github(data: dict, limit: int = 300) -> int:
     added_or_updated = 0
 
     for r in raw_runs:
+        # Skip in-progress/queued runs (such as the current pages workflow itself)
+        # so they are not recorded with conclusion="unknown".
+        if r.get("status") != "completed" or not r.get("conclusion"):
+            continue
         db_id = str(r["databaseId"])
         created = r["createdAt"]
         updated = r.get("updatedAt") or created

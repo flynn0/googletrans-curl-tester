@@ -1,10 +1,10 @@
 name: pages
 
 on:
-  push:
-    branches: [main]
-  schedule:
-    - cron: "45 6 * * *"
+  workflow_run:
+    workflows: ["tests"]
+    types:
+      - completed
   workflow_dispatch:
 
 permissions:
@@ -23,6 +23,10 @@ env:
 
 jobs:
   build:
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.event != 'pull_request')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7

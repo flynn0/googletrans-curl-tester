@@ -324,6 +324,10 @@ function moduleSection(module) {
 // 30 Tickbar Indicator Component
 // ---------------------------------------------------------------------------
 
+const FAILURE_CONCLUSIONS = new Set(["failure", "timed_out", "cancelled", "action_required", "startup_failure"]);
+const isCompletedRun = (r) => r.status === "completed" && r.conclusion && r.conclusion !== "unknown";
+const isFailureRun = (r) => FAILURE_CONCLUSIONS.has(r.conclusion);
+
 function tickbarSection(history) {
   if (!history || !history.runs || history.runs.length === 0) return null;
 
@@ -421,7 +425,7 @@ function tickbarSection(history) {
     const tickBar = el("div", { class: "tick-bar" });
 
     if (mode === "runs") {
-      const slice = runs.slice(-30);
+      const slice = runs.filter(isCompletedRun).slice(-30);
       const totalInSlice = slice.length;
       const successInSlice = slice.filter((r) => r.conclusion === "success").length;
       const rate = totalInSlice > 0 ? ((successInSlice / totalInSlice) * 100).toFixed(1) : 0;
@@ -464,9 +468,11 @@ function tickbarSection(history) {
       for (let i = 29; i >= 0; i--) {
         const d = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - i));
         const dateStr = d.toISOString().slice(0, 10);
-        const dayRuns = runs.filter((r) => (r.created_at || "").slice(0, 10) === dateStr);
+        const dayRuns = runs.filter(
+          (r) => isCompletedRun(r) && (r.created_at || "").slice(0, 10) === dateStr,
+        );
         const success = dayRuns.filter((r) => r.conclusion === "success").length;
-        const failure = dayRuns.filter((r) => r.conclusion !== "success").length;
+        const failure = dayRuns.filter(isFailureRun).length;
         days.push({
           dateStr,
           total: dayRuns.length,
@@ -570,12 +576,13 @@ function heatmapSection(history) {
   const runs = history.runs;
   const byDate = {};
   for (const r of runs) {
+    if (!isCompletedRun(r)) continue;
     const d = (r.created_at || "").slice(0, 10);
     if (!d) continue;
     if (!byDate[d]) byDate[d] = { total: 0, success: 0, failure: 0, runs: [] };
     byDate[d].total += 1;
     if (r.conclusion === "success") byDate[d].success += 1;
-    else byDate[d].failure += 1;
+    else if (isFailureRun(r)) byDate[d].failure += 1;
     byDate[d].runs.push(r);
   }
 
