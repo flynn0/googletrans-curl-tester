@@ -225,3 +225,8 @@ __marimo__/
 # Test dashboard (Vite)
 dashboard/node_modules/
 dashboard/dist/
+
+# Cloudflare Worker (Wrangler)
+.wrangler/
+worker/node_modules/
+worker/.dev.vars

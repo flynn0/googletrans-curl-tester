@@ -4,8 +4,7 @@ on:
   push:
     branches: [main]
   pull_request:
-  schedule:
-    - cron: "0 6 * * *"
+  # Scheduled runs are triggered externally via Cloudflare Worker (worker/) at 03:14 UTC.
   workflow_dispatch:
     inputs:
       expected_version:

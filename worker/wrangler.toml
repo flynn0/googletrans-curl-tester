@@ -1,0 +1,15 @@
+name = "googletrans-curl-tester-trigger"
+main = "src/index.js"
+compatibility_date = "2026-12-03"
+workers_dev = false
+preview_urls = false
+
+[triggers]
+# 03:14 UTC daily (10:14 ICT / Vietnam time, UTC+7)
+crons = ["14 3 * * *"]
+
+[vars]
+GITHUB_OWNER = "flynn0"
+GITHUB_REPO = "googletrans-curl-tester"
+GITHUB_WORKFLOW = "test.yml"
+GITHUB_REF = "main"
