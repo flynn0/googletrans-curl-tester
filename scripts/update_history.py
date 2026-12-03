@@ -2,7 +2,7 @@
 """Maintains the run history database (history.json) for googletrans-curl-tester.
 
 Keeps track of historical and future test runs, both from GitHub Actions
-workflows (tests, pages) and from local pytest reports.
+test workflows (tests) and from pytest reports.
 
 Usage:
     python scripts/update_history.py --sync-gh
@@ -47,7 +47,15 @@ def load_history(path: Path) -> dict:
 
 
 def recompute_summary(data: dict) -> dict:
-    runs = data.get("runs", [])
+    # Keep only completed test runs (exclude site deploy workflows such as 'pages'
+    # and in-progress runs without a final conclusion).
+    runs = [
+        r
+        for r in data.get("runs", [])
+        if r.get("workflow") != "pages"
+        and r.get("status") == "completed"
+        and r.get("conclusion") not in (None, "", "unknown")
+    ]
     # Sort chronologically (oldest first)
     runs.sort(key=lambda r: r.get("created_at") or "")
 
@@ -96,8 +104,11 @@ def sync_from_github(data: dict, limit: int = 300) -> int:
     added_or_updated = 0
 
     for r in raw_runs:
-        # Skip in-progress/queued runs (such as the current pages workflow itself)
-        # so they are not recorded with conclusion="unknown".
+        workflow_name = r.get("workflowName") or r.get("name") or ""
+        # Only track test workflows; ignore GitHub Pages build/deploy workflows
+        # and in-progress/queued runs that have no final conclusion yet.
+        if workflow_name == "pages":
+            continue
         if r.get("status") != "completed" or not r.get("conclusion"):
             continue
         db_id = str(r["databaseId"])

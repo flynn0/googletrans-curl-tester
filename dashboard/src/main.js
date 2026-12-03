@@ -2,7 +2,7 @@ import "./style.css";
 
 const DATA_URL = `${import.meta.env.BASE_URL}results.json`;
 const HISTORY_URL = `${import.meta.env.BASE_URL}history.json`;
-const RELEASE_VERSION = "0.2.3";
+const RELEASE_VERSION = "0.2.4";
 
 const OUTCOME_LABELS = {
   passed: "passed",
@@ -326,12 +326,14 @@ function moduleSection(module) {
 
 const FAILURE_CONCLUSIONS = new Set(["failure", "timed_out", "cancelled", "action_required", "startup_failure"]);
 const isCompletedRun = (r) => r.status === "completed" && r.conclusion && r.conclusion !== "unknown";
+const isTestRun = (r) => r.workflow !== "pages" && isCompletedRun(r);
 const isFailureRun = (r) => FAILURE_CONCLUSIONS.has(r.conclusion);
 
 function tickbarSection(history) {
-  if (!history || !history.runs || history.runs.length === 0) return null;
+  if (!history || !history.runs) return null;
 
-  const runs = history.runs;
+  const runs = history.runs.filter(isTestRun);
+  if (runs.length === 0) return null;
   let mode = "runs"; // "runs" or "days"
 
   const container = el("section", { class: "history-section" });
@@ -425,7 +427,7 @@ function tickbarSection(history) {
     const tickBar = el("div", { class: "tick-bar" });
 
     if (mode === "runs") {
-      const slice = runs.filter(isCompletedRun).slice(-30);
+      const slice = runs.slice(-30);
       const totalInSlice = slice.length;
       const successInSlice = slice.filter((r) => r.conclusion === "success").length;
       const rate = totalInSlice > 0 ? ((successInSlice / totalInSlice) * 100).toFixed(1) : 0;
@@ -468,9 +470,7 @@ function tickbarSection(history) {
       for (let i = 29; i >= 0; i--) {
         const d = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - i));
         const dateStr = d.toISOString().slice(0, 10);
-        const dayRuns = runs.filter(
-          (r) => isCompletedRun(r) && (r.created_at || "").slice(0, 10) === dateStr,
-        );
+        const dayRuns = runs.filter((r) => (r.created_at || "").slice(0, 10) === dateStr);
         const success = dayRuns.filter((r) => r.conclusion === "success").length;
         const failure = dayRuns.filter(isFailureRun).length;
         days.push({
@@ -571,12 +571,13 @@ function tickbarSection(history) {
 // ---------------------------------------------------------------------------
 
 function heatmapSection(history) {
-  if (!history || !history.runs || history.runs.length === 0) return null;
+  if (!history || !history.runs) return null;
 
-  const runs = history.runs;
+  const runs = history.runs.filter(isTestRun);
+  if (runs.length === 0) return null;
+
   const byDate = {};
   for (const r of runs) {
-    if (!isCompletedRun(r)) continue;
     const d = (r.created_at || "").slice(0, 10);
     if (!d) continue;
     if (!byDate[d]) byDate[d] = { total: 0, success: 0, failure: 0, runs: [] };
@@ -784,10 +785,9 @@ function heatmapSection(history) {
     el("div", { class: "heatmap-body" }, weekdaysCol, weeksRow),
   );
 
-  const summary = history.summary || {};
-  const totalRuns = summary.total_runs ?? runs.length;
-  const succRuns = summary.successful_runs ?? runs.filter((r) => r.conclusion === "success").length;
-  const succRate = summary.success_rate ?? (totalRuns ? ((succRuns / totalRuns) * 100).toFixed(1) : 0);
+  const totalRuns = runs.length;
+  const succRuns = runs.filter((r) => r.conclusion === "success").length;
+  const succRate = totalRuns ? ((succRuns / totalRuns) * 100).toFixed(1) : 0;
 
   const header = el(
     "div",

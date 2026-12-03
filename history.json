@@ -1,14 +1,14 @@
 {
   "version": "1.0",
   "repository": "flynn0/googletrans-curl-tester",
-  "last_updated": "2026-11-24T03:32:55+00:00",
+  "last_updated": "2026-12-03T07:16:39+00:00",
   "summary": {
-    "total_runs": 141,
-    "successful_runs": 132,
-    "failed_runs": 9,
-    "success_rate": 93.6,
+    "total_runs": 92,
+    "successful_runs": 85,
+    "failed_runs": 7,
+    "success_rate": 92.4,
     "first_run": "2026-10-07T17:15:40Z",
-    "latest_run": "2026-11-24T03:32:55+00:00"
+    "latest_run": "2026-12-03T07:09:27Z"
   },
   "runs": [
     {
@@ -82,20 +82,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/37662441885"
     },
     {
-      "id": "37662458849",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "push",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-07T17:52:37Z",
-      "updated_at": "2026-10-07T17:53:22Z",
-      "duration": 45,
-      "commit": "ce4fccc",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/37662458849"
-    },
-    {
       "id": "37662458863",
       "workflow": "tests",
       "name": "tests",
@@ -138,20 +124,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/37667267166"
     },
     {
-      "id": "37670344498",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "push",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-07T18:53:58Z",
-      "updated_at": "2026-10-07T18:54:52Z",
-      "duration": 54,
-      "commit": "0350686",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/37670344498"
-    },
-    {
       "id": "37670344360",
       "workflow": "tests",
       "name": "tests",
@@ -178,20 +150,6 @@
       "commit": "96266a2",
       "branch": "lock-in-version-fix-online-ci",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/37709005970"
-    },
-    {
-      "id": "37709425824",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "push",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-08T00:45:33Z",
-      "updated_at": "2026-10-08T00:46:06Z",
-      "duration": 33,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/37709425824"
     },
     {
       "id": "37709425822",
@@ -222,20 +180,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/37735868853"
     },
     {
-      "id": "37740713408",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-08T06:59:28Z",
-      "updated_at": "2026-10-08T07:00:15Z",
-      "duration": 47,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/37740713408"
-    },
-    {
       "id": "37891888791",
       "workflow": "tests",
       "name": "tests",
@@ -248,20 +192,6 @@
       "commit": "43cc63a",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/37891888791"
-    },
-    {
-      "id": "37896529384",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-09T07:00:04Z",
-      "updated_at": "2026-10-09T07:00:41Z",
-      "duration": 37,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/37896529384"
     },
     {
       "id": "38029730301",
@@ -278,20 +208,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/38029730301"
     },
     {
-      "id": "38032651903",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-10T06:56:05Z",
-      "updated_at": "2026-10-10T06:56:36Z",
-      "duration": 31,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/38032651903"
-    },
-    {
       "id": "38116947879",
       "workflow": "tests",
       "name": "tests",
@@ -304,20 +220,6 @@
       "commit": "43cc63a",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/38116947879"
-    },
-    {
-      "id": "38119741189",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-11T06:57:21Z",
-      "updated_at": "2026-10-11T06:57:48Z",
-      "duration": 27,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/38119741189"
     },
     {
       "id": "38211124056",
@@ -334,20 +236,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/38211124056"
     },
     {
-      "id": "38215884421",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-12T07:05:57Z",
-      "updated_at": "2026-10-12T07:06:27Z",
-      "duration": 30,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/38215884421"
-    },
-    {
       "id": "38355074482",
       "workflow": "tests",
       "name": "tests",
@@ -360,20 +248,6 @@
       "commit": "43cc63a",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/38355074482"
-    },
-    {
-      "id": "38360506340",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-13T07:05:27Z",
-      "updated_at": "2026-10-13T07:06:04Z",
-      "duration": 37,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/38360506340"
     },
     {
       "id": "38521378892",
@@ -390,20 +264,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/38521378892"
     },
     {
-      "id": "38527603033",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-14T07:19:44Z",
-      "updated_at": "2026-10-14T07:20:31Z",
-      "duration": 47,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/38527603033"
-    },
-    {
       "id": "38691675451",
       "workflow": "tests",
       "name": "tests",
@@ -416,20 +276,6 @@
       "commit": "43cc63a",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/38691675451"
-    },
-    {
-      "id": "38698047728",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-15T07:20:08Z",
-      "updated_at": "2026-10-15T07:20:49Z",
-      "duration": 41,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/38698047728"
     },
     {
       "id": "38860452308",
@@ -446,20 +292,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/38860452308"
     },
     {
-      "id": "38866369927",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-16T07:18:22Z",
-      "updated_at": "2026-10-16T07:18:59Z",
-      "duration": 37,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/38866369927"
-    },
-    {
       "id": "39009163623",
       "workflow": "tests",
       "name": "tests",
@@ -472,20 +304,6 @@
       "commit": "43cc63a",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/39009163623"
-    },
-    {
-      "id": "39012861099",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-17T07:13:56Z",
-      "updated_at": "2026-10-17T07:14:29Z",
-      "duration": 33,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/39012861099"
     },
     {
       "id": "39103310295",
@@ -502,20 +320,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/39103310295"
     },
     {
-      "id": "39106905988",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-18T07:14:12Z",
-      "updated_at": "2026-10-18T07:15:03Z",
-      "duration": 51,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/39106905988"
-    },
-    {
       "id": "39209458138",
       "workflow": "tests",
       "name": "tests",
@@ -528,20 +332,6 @@
       "commit": "43cc63a",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/39209458138"
-    },
-    {
-      "id": "39216202736",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-19T07:28:25Z",
-      "updated_at": "2026-10-19T07:28:58Z",
-      "duration": 33,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/39216202736"
     },
     {
       "id": "39379698142",
@@ -558,20 +348,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/39379698142"
     },
     {
-      "id": "39385929938",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-20T07:21:04Z",
-      "updated_at": "2026-10-20T07:22:00Z",
-      "duration": 56,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/39385929938"
-    },
-    {
       "id": "39554814096",
       "workflow": "tests",
       "name": "tests",
@@ -584,20 +360,6 @@
       "commit": "43cc63a",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/39554814096"
-    },
-    {
-      "id": "39561759678",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-21T07:24:35Z",
-      "updated_at": "2026-10-21T07:25:17Z",
-      "duration": 42,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/39561759678"
     },
     {
       "id": "39733440140",
@@ -614,20 +376,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/39733440140"
     },
     {
-      "id": "39740396705",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-22T07:25:34Z",
-      "updated_at": "2026-10-22T07:27:32Z",
-      "duration": 118,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/39740396705"
-    },
-    {
       "id": "39910893469",
       "workflow": "tests",
       "name": "tests",
@@ -640,20 +388,6 @@
       "commit": "43cc63a",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/39910893469"
-    },
-    {
-      "id": "39917441374",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-23T07:23:54Z",
-      "updated_at": "2026-10-23T07:26:05Z",
-      "duration": 131,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/39917441374"
     },
     {
       "id": "40069543046",
@@ -670,20 +404,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/40069543046"
     },
     {
-      "id": "40073558981",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-24T07:17:37Z",
-      "updated_at": "2026-10-24T07:18:12Z",
-      "duration": 35,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/40073558981"
-    },
-    {
       "id": "40168544414",
       "workflow": "tests",
       "name": "tests",
@@ -696,20 +416,6 @@
       "commit": "43cc63a",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/40168544414"
-    },
-    {
-      "id": "40172297730",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-25T07:18:52Z",
-      "updated_at": "2026-10-25T07:19:45Z",
-      "duration": 53,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/40172297730"
     },
     {
       "id": "40279581337",
@@ -726,20 +432,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/40279581337"
     },
     {
-      "id": "40286361393",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-26T07:32:01Z",
-      "updated_at": "2026-10-26T07:32:43Z",
-      "duration": 42,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/40286361393"
-    },
-    {
       "id": "40460746743",
       "workflow": "tests",
       "name": "tests",
@@ -752,20 +444,6 @@
       "commit": "43cc63a",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/40460746743"
-    },
-    {
-      "id": "40467297679",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-27T07:28:10Z",
-      "updated_at": "2026-10-27T07:28:47Z",
-      "duration": 37,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/40467297679"
     },
     {
       "id": "40643910020",
@@ -782,20 +460,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/40643910020"
     },
     {
-      "id": "40651386890",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-28T07:38:27Z",
-      "updated_at": "2026-10-28T07:39:02Z",
-      "duration": 35,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/40651386890"
-    },
-    {
       "id": "40829503459",
       "workflow": "tests",
       "name": "tests",
@@ -808,20 +472,6 @@
       "commit": "43cc63a",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/40829503459"
-    },
-    {
-      "id": "40836922081",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-29T07:40:15Z",
-      "updated_at": "2026-10-29T07:41:09Z",
-      "duration": 54,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/40836922081"
     },
     {
       "id": "41014323667",
@@ -838,20 +488,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41014323667"
     },
     {
-      "id": "41021485013",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-30T07:40:06Z",
-      "updated_at": "2026-10-30T07:40:45Z",
-      "duration": 39,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41021485013"
-    },
-    {
       "id": "41176747540",
       "workflow": "tests",
       "name": "tests",
@@ -866,20 +502,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41176747540"
     },
     {
-      "id": "41181037461",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-10-31T07:32:53Z",
-      "updated_at": "2026-10-31T07:33:49Z",
-      "duration": 56,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41181037461"
-    },
-    {
       "id": "41281276497",
       "workflow": "tests",
       "name": "tests",
@@ -892,34 +514,6 @@
       "commit": "43cc63a",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41281276497"
-    },
-    {
-      "id": "41285550521",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-01T07:37:41Z",
-      "updated_at": "2026-11-01T07:38:17Z",
-      "duration": 36,
-      "commit": "43cc63a",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41285550521"
-    },
-    {
-      "id": "41401650576",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "push",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-02T06:42:50Z",
-      "updated_at": "2026-11-02T06:43:22Z",
-      "duration": 32,
-      "commit": "3a1d87c",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41401650576"
     },
     {
       "id": "41401650558",
@@ -950,20 +544,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41402866917"
     },
     {
-      "id": "41403149334",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "push",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-02T06:57:07Z",
-      "updated_at": "2026-11-02T06:57:37Z",
-      "duration": 30,
-      "commit": "f22c6dd",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41403149334"
-    },
-    {
       "id": "41403149306",
       "workflow": "tests",
       "name": "tests",
@@ -992,20 +572,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41403999797"
     },
     {
-      "id": "41403999781",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "push",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-02T07:05:12Z",
-      "updated_at": "2026-11-02T07:05:55Z",
-      "duration": 43,
-      "commit": "b607e08",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41403999781"
-    },
-    {
       "id": "pytest-b607e08-20261102T073700+0000",
       "workflow": "local-pytest",
       "name": "pytest (full)",
@@ -1030,20 +596,6 @@
       }
     },
     {
-      "id": "41408298865",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "push",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-02T07:45:01Z",
-      "updated_at": "2026-11-02T07:45:53Z",
-      "duration": 52,
-      "commit": "8e5e058",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41408298865"
-    },
-    {
       "id": "41408298565",
       "workflow": "tests",
       "name": "tests",
@@ -1056,20 +608,6 @@
       "commit": "8e5e058",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41408298565"
-    },
-    {
-      "id": "41409730418",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-02T07:58:27Z",
-      "updated_at": "2026-11-02T07:59:08Z",
-      "duration": 41,
-      "commit": "8e5e058",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41409730418"
     },
     {
       "id": "pytest-8e5e058-20261102T083208+0000",
@@ -1182,20 +720,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41416119594"
     },
     {
-      "id": "41416119299",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "push",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-02T08:51:37Z",
-      "updated_at": "2026-11-02T08:52:17Z",
-      "duration": 40,
-      "commit": "fe8c51e",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41416119299"
-    },
-    {
       "id": "41605224519",
       "workflow": "tests",
       "name": "tests",
@@ -1208,20 +732,6 @@
       "commit": "fe8c51e",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41605224519"
-    },
-    {
-      "id": "41605730160",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "workflow_dispatch",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-03T08:46:06Z",
-      "updated_at": "2026-11-03T08:46:45Z",
-      "duration": 39,
-      "commit": "fe8c51e",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41605730160"
     },
     {
       "id": "pytest-fe8c51e-20261103T091102+0000",
@@ -1246,20 +756,6 @@
         "xfailed": 0,
         "xpassed": 0
       }
-    },
-    {
-      "id": "41609030995",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "push",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-03T09:11:43Z",
-      "updated_at": "2026-11-03T09:12:36Z",
-      "duration": 53,
-      "commit": "8f40203",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41609030995"
     },
     {
       "id": "41609030882",
@@ -1290,34 +786,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41642683241"
     },
     {
-      "id": "41655663928",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-11-03T14:38:18Z",
-      "updated_at": "2026-11-03T14:39:23Z",
-      "duration": 65,
-      "commit": "8f40203",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41655663928"
-    },
-    {
-      "id": "41814034322",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "workflow_dispatch",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-04T10:24:59Z",
-      "updated_at": "2026-11-04T10:25:41Z",
-      "duration": 42,
-      "commit": "8f40203",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41814034322"
-    },
-    {
       "id": "41838372748",
       "workflow": "tests",
       "name": "tests",
@@ -1330,20 +798,6 @@
       "commit": "8f40203",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41838372748"
-    },
-    {
-      "id": "41851770354",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-04T14:51:34Z",
-      "updated_at": "2026-11-04T14:52:22Z",
-      "duration": 48,
-      "commit": "8f40203",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/41851770354"
     },
     {
       "id": "42038170115",
@@ -1360,20 +814,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/42038170115"
     },
     {
-      "id": "42049890435",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-05T14:56:26Z",
-      "updated_at": "2026-11-05T14:57:09Z",
-      "duration": 43,
-      "commit": "8f40203",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/42049890435"
-    },
-    {
       "id": "42225589552",
       "workflow": "tests",
       "name": "tests",
@@ -1386,20 +826,6 @@
       "commit": "8f40203",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/42225589552"
-    },
-    {
-      "id": "42235288983",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-06T14:35:31Z",
-      "updated_at": "2026-11-06T14:36:16Z",
-      "duration": 45,
-      "commit": "8f40203",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/42235288983"
     },
     {
       "id": "42370979122",
@@ -1416,20 +842,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/42370979122"
     },
     {
-      "id": "42377321251",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-07T13:31:07Z",
-      "updated_at": "2026-11-07T13:31:37Z",
-      "duration": 30,
-      "commit": "8f40203",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/42377321251"
-    },
-    {
       "id": "42480282831",
       "workflow": "tests",
       "name": "tests",
@@ -1442,20 +854,6 @@
       "commit": "8f40203",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/42480282831"
-    },
-    {
-      "id": "42486839146",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-08T13:50:12Z",
-      "updated_at": "2026-11-08T13:50:49Z",
-      "duration": 37,
-      "commit": "8f40203",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/42486839146"
     },
     {
       "id": "42637197545",
@@ -1472,20 +870,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/42637197545"
     },
     {
-      "id": "42658733598",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-09T16:50:07Z",
-      "updated_at": "2026-11-09T16:50:44Z",
-      "duration": 37,
-      "commit": "8f40203",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/42658733598"
-    },
-    {
       "id": "42829282482",
       "workflow": "tests",
       "name": "tests",
@@ -1498,20 +882,6 @@
       "commit": "8f40203",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/42829282482"
-    },
-    {
-      "id": "42842050412",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-10T15:13:10Z",
-      "updated_at": "2026-11-10T15:13:47Z",
-      "duration": 37,
-      "commit": "8f40203",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/42842050412"
     },
     {
       "id": "43027040293",
@@ -1528,20 +898,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/43027040293"
     },
     {
-      "id": "43040904454",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-11T14:41:30Z",
-      "updated_at": "2026-11-11T14:42:15Z",
-      "duration": 45,
-      "commit": "8f40203",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/43040904454"
-    },
-    {
       "id": "43067621406",
       "workflow": "tests",
       "name": "tests",
@@ -1554,20 +910,6 @@
       "commit": "8f40203",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/43067621406"
-    },
-    {
-      "id": "43067945018",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "workflow_dispatch",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-11T17:24:58Z",
-      "updated_at": "2026-11-11T17:25:45Z",
-      "duration": 47,
-      "commit": "8f40203",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/43067945018"
     },
     {
       "id": "43235233570",
@@ -1584,20 +926,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/43235233570"
     },
     {
-      "id": "43249349243",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-12T15:34:58Z",
-      "updated_at": "2026-11-12T15:35:48Z",
-      "duration": 50,
-      "commit": "8f40203",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/43249349243"
-    },
-    {
       "id": "43259197991",
       "workflow": "tests",
       "name": "tests",
@@ -1610,20 +938,6 @@
       "commit": "8f40203",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/43259197991"
-    },
-    {
-      "id": "43259744525",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "workflow_dispatch",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-12T16:32:18Z",
-      "updated_at": "2026-11-12T16:33:04Z",
-      "duration": 46,
-      "commit": "8f40203",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/43259744525"
     },
     {
       "id": "43435369206",
@@ -1640,20 +954,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/43435369206"
     },
     {
-      "id": "43447148659",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-13T14:53:59Z",
-      "updated_at": "2026-11-13T14:54:38Z",
-      "duration": 39,
-      "commit": "8f40203",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/43447148659"
-    },
-    {
       "id": "43596133718",
       "workflow": "tests",
       "name": "tests",
@@ -1666,20 +966,6 @@
       "commit": "8f40203",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/43596133718"
-    },
-    {
-      "id": "43601459261",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-14T13:46:41Z",
-      "updated_at": "2026-11-14T13:47:30Z",
-      "duration": 49,
-      "commit": "8f40203",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/43601459261"
     },
     {
       "id": "pytest-8f40203-20261114T155243+0000",
@@ -1744,20 +1030,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/43614661735"
     },
     {
-      "id": "43614661729",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "push",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-14T16:16:02Z",
-      "updated_at": "2026-11-14T16:17:05Z",
-      "duration": 63,
-      "commit": "3fbfb21",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/43614661729"
-    },
-    {
       "id": "43668769975",
       "workflow": "tests",
       "name": "tests",
@@ -1770,20 +1042,6 @@
       "commit": "3fbfb21",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/43668769975"
-    },
-    {
-      "id": "43668874474",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "workflow_dispatch",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-15T02:40:26Z",
-      "updated_at": "2026-11-15T02:41:07Z",
-      "duration": 41,
-      "commit": "3fbfb21",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/43668874474"
     },
     {
       "id": "43717529360",
@@ -1800,20 +1058,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/43717529360"
     },
     {
-      "id": "43723484696",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-15T14:16:53Z",
-      "updated_at": "2026-11-15T14:17:34Z",
-      "duration": 41,
-      "commit": "3fbfb21",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/43723484696"
-    },
-    {
       "id": "43884180043",
       "workflow": "tests",
       "name": "tests",
@@ -1826,20 +1070,6 @@
       "commit": "3fbfb21",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/43884180043"
-    },
-    {
-      "id": "43906954472",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-16T16:23:30Z",
-      "updated_at": "2026-11-16T16:24:27Z",
-      "duration": 57,
-      "commit": "3fbfb21",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/43906954472"
     },
     {
       "id": "44111206631",
@@ -1856,20 +1086,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/44111206631"
     },
     {
-      "id": "44126016550",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-17T16:27:41Z",
-      "updated_at": "2026-11-17T16:28:19Z",
-      "duration": 38,
-      "commit": "3fbfb21",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/44126016550"
-    },
-    {
       "id": "44328245934",
       "workflow": "tests",
       "name": "tests",
@@ -1882,20 +1098,6 @@
       "commit": "3fbfb21",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/44328245934"
-    },
-    {
-      "id": "44341532454",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-18T15:57:14Z",
-      "updated_at": "2026-11-18T15:58:23Z",
-      "duration": 69,
-      "commit": "3fbfb21",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/44341532454"
     },
     {
       "id": "44548824092",
@@ -1912,20 +1114,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/44548824092"
     },
     {
-      "id": "44561483941",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-19T16:02:01Z",
-      "updated_at": "2026-11-19T16:03:02Z",
-      "duration": 61,
-      "commit": "3fbfb21",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/44561483941"
-    },
-    {
       "id": "44754934558",
       "workflow": "tests",
       "name": "tests",
@@ -1938,20 +1126,6 @@
       "commit": "3fbfb21",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/44754934558"
-    },
-    {
-      "id": "44766252319",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-20T15:44:11Z",
-      "updated_at": "2026-11-20T15:44:59Z",
-      "duration": 48,
-      "commit": "3fbfb21",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/44766252319"
     },
     {
       "id": "44911105284",
@@ -1968,20 +1142,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/44911105284"
     },
     {
-      "id": "44916402055",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-21T14:55:08Z",
-      "updated_at": "2026-11-21T14:55:50Z",
-      "duration": 42,
-      "commit": "3fbfb21",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/44916402055"
-    },
-    {
       "id": "45029277573",
       "workflow": "tests",
       "name": "tests",
@@ -1996,20 +1156,6 @@
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/45029277573"
     },
     {
-      "id": "45035210547",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "success",
-      "created_at": "2026-11-22T14:52:53Z",
-      "updated_at": "2026-11-22T14:53:38Z",
-      "duration": 45,
-      "commit": "3fbfb21",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/45035210547"
-    },
-    {
       "id": "45220941505",
       "workflow": "tests",
       "name": "tests",
@@ -2022,20 +1168,6 @@
       "commit": "3fbfb21",
       "branch": "main",
       "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/45220941505"
-    },
-    {
-      "id": "45241339885",
-      "workflow": "pages",
-      "name": "pages",
-      "event": "schedule",
-      "status": "completed",
-      "conclusion": "failure",
-      "created_at": "2026-11-23T18:43:07Z",
-      "updated_at": "2026-11-23T18:43:42Z",
-      "duration": 35,
-      "commit": "3fbfb21",
-      "branch": "main",
-      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/45241339885"
     },
     {
       "id": "pytest-3fbfb21-20261124T033049+0000",
@@ -2084,6 +1216,188 @@
         "xfailed": 0,
         "xpassed": 0
       }
+    },
+    {
+      "id": "45320387309",
+      "workflow": "tests",
+      "name": "tests",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-24T03:33:54Z",
+      "updated_at": "2026-11-24T03:35:08Z",
+      "duration": 74,
+      "commit": "d90148c",
+      "branch": "main",
+      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/45320387309"
+    },
+    {
+      "id": "45440197478",
+      "workflow": "tests",
+      "name": "tests",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-24T16:42:13Z",
+      "updated_at": "2026-11-24T16:42:41Z",
+      "duration": 28,
+      "commit": "d90148c",
+      "branch": "main",
+      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/45440197478"
+    },
+    {
+      "id": "45654057247",
+      "workflow": "tests",
+      "name": "tests",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-25T16:27:27Z",
+      "updated_at": "2026-11-25T16:27:55Z",
+      "duration": 28,
+      "commit": "d90148c",
+      "branch": "main",
+      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/45654057247"
+    },
+    {
+      "id": "45854610658",
+      "workflow": "tests",
+      "name": "tests",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-26T16:00:23Z",
+      "updated_at": "2026-11-26T16:00:44Z",
+      "duration": 21,
+      "commit": "d90148c",
+      "branch": "main",
+      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/45854610658"
+    },
+    {
+      "id": "46028304232",
+      "workflow": "tests",
+      "name": "tests",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-27T15:49:30Z",
+      "updated_at": "2026-11-27T15:49:55Z",
+      "duration": 25,
+      "commit": "d90148c",
+      "branch": "main",
+      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/46028304232"
+    },
+    {
+      "id": "46156237536",
+      "workflow": "tests",
+      "name": "tests",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-28T14:44:54Z",
+      "updated_at": "2026-11-28T14:45:19Z",
+      "duration": 25,
+      "commit": "d90148c",
+      "branch": "main",
+      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/46156237536"
+    },
+    {
+      "id": "46274517621",
+      "workflow": "tests",
+      "name": "tests",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-29T14:44:49Z",
+      "updated_at": "2026-11-29T14:45:13Z",
+      "duration": 24,
+      "commit": "d90148c",
+      "branch": "main",
+      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/46274517621"
+    },
+    {
+      "id": "46477107098",
+      "workflow": "tests",
+      "name": "tests",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-11-30T17:46:54Z",
+      "updated_at": "2026-11-30T17:47:21Z",
+      "duration": 27,
+      "commit": "d90148c",
+      "branch": "main",
+      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/46477107098"
+    },
+    {
+      "id": "46781187854",
+      "workflow": "tests",
+      "name": "tests",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-02T00:42:41Z",
+      "updated_at": "2026-12-02T00:43:07Z",
+      "duration": 26,
+      "commit": "d90148c",
+      "branch": "main",
+      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/46781187854"
+    },
+    {
+      "id": "47044457795",
+      "workflow": "tests",
+      "name": "tests",
+      "event": "workflow_dispatch",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T05:41:50Z",
+      "updated_at": "2026-12-03T05:42:21Z",
+      "duration": 31,
+      "commit": "d90148c",
+      "branch": "main",
+      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/47044457795"
+    },
+    {
+      "id": "47045990609",
+      "workflow": "tests",
+      "name": "tests",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T05:54:17Z",
+      "updated_at": "2026-12-03T05:54:39Z",
+      "duration": 22,
+      "commit": "d90148c",
+      "branch": "main",
+      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/47045990609"
+    },
+    {
+      "id": "47053847832",
+      "workflow": "tests",
+      "name": "tests",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T06:56:03Z",
+      "updated_at": "2026-12-03T06:57:30Z",
+      "duration": 87,
+      "commit": "7823129",
+      "branch": "main",
+      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/47053847832"
+    },
+    {
+      "id": "47055637073",
+      "workflow": "tests",
+      "name": "tests",
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-03T07:09:27Z",
+      "updated_at": "2026-12-03T07:10:57Z",
+      "duration": 90,
+      "commit": "cac953e",
+      "branch": "main",
+      "url": "https://github.com/flynn0/googletrans-curl-tester/actions/runs/47055637073"
     }
   ]
 }
